@@ -1,0 +1,10 @@
+.DS_Store
+*.pyc
+__pycache__/
+.agent/
+drive/old_kz/
+drive/old_rus/
+drive/new_kz/
+drive/new_rus/
+drive/sample_kz/
+*.pdf
